@@ -1,0 +1,25 @@
+<hibernate-configuration>
+  <session-factory>
+    <!-- Conexión a BD -->
+    <property name="hibernate.connection.url">
+      jdbc:mysql://localhost:3307/fp_academia_m21_a
+    </property>
+    <property name="hibernate.connection.username">root</property>
+    <property name="hibernate.connection.password">ChuckNorris2025</property>
+
+    <!-- Dialecto -->
+    <property name="hibernate.dialect">
+      org.hibernate.dialect.MySQL8Dialect
+    </property>
+
+    <!-- Comportamiento esquema -->
+    <property name="hibernate.hbm2ddl.auto">update</property>
+
+    <!-- Mostrar SQL generado -->
+    <property name="hibernate.show_sql">true</property>
+
+    <!-- Mapeo de entidades -->
+    <mapping class="models.Alumno"/>
+    <mapping class="models.Curso"/>
+  </session-factory>
+</hibernate-configuration>
