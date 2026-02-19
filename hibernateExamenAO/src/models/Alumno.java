@@ -34,8 +34,8 @@ public class Alumno {
         this.curso = curso;
     }
 
-    public Alumno getId() {
-        return getId();
+    public Long getId() {
+        return this.id;
     }
 
     public void setId(Long id) {

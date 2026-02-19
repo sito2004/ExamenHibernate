@@ -25,8 +25,8 @@ public class Curso {
         this.nivel = nivel;
     }
 
-    public Curso getId() {
-        return getId();
+    public Long getId() {
+        return this.id;
     }
 
     public void setId(Long id) {
